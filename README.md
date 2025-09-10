@@ -16,6 +16,8 @@ Here, I explore the art of turning data into insights through analytics and stor
 ---
 
 ## ✍️ Featured Articles
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
 - [Power Query: The Analyst’s Secret Weapon for Data Transformation](https://medium.com/@benkatibi/power-query-the-analysts-secret-weapon-for-data-transformation-1f52976b3bb4)
 
 ---
